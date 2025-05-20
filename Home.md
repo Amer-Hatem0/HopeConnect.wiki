@@ -9,7 +9,7 @@ Welcome to the HopeConnect wiki!
 * **Multer** for handling file uploads (images, reports).
 * **JWT (JSON Web Tokens)** for secure authentication and role-based authorization.
 * **dotenv** for environment configuration.
-* **MySQL2** as the database driver.
+* **MySQL** as the database driver.
 
 ### 🎨 Frontend:
 
