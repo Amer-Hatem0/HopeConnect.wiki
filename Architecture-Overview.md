@@ -4,6 +4,7 @@
 
 * **RESTful API** principles applied to ensure each route corresponds to a resource (GET/POST/PUT/DELETE).
 * **Role-based Routing Layer** enables secure, modular access to different sections of the system.
+* **A modular routing structure is used, with each feature (such as orphans, donors, tasks) encapsulated in its own route and controller file.
 
 ### 📁 Folder Structure (Backend):
 
